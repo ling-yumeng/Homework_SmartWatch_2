@@ -1,0 +1,6 @@
+[submodule "FPGA/Light_Model/deps/I2C-in-verilog"]
+	path = FPGA/Light_Model/deps/I2C-in-verilog
+	url = ssh://github.com/Nainikas/I2C-in-verilog.git
+[submodule "KiCad/PPG_Sensor"]
+	path = KiCad/PPG_Sensor
+	url = ssh://github.com/ling-yumeng/PPG_Sensor.git

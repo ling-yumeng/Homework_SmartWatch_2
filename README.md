@@ -22,5 +22,9 @@ Data Sheet: [ref/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf](ref
 Data Sheet: [ref/GD5F1GQ4xBxIG.pdf](ref/GD5F1GQ4xBxIG.pdf)
 
 
+## Dependency
 
+I2C Controller: [https://github.com/Nainikas/I2C-in-verilog](https://github.com/Nainikas/I2C-in-verilog)  
+    Submodule: 'FPGA/Light_Model/deps/I2C-in-verilog'（ssh://github.com/Nainikas/I2C-in-verilog.git）
+    
 
