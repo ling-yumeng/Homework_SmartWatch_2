@@ -1,0 +1,14 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               4M
+Start Address      0x00000000
+End Address        0x003FFFFF
+Checksum           0x1E7A7CF5
+Fill Value         0xFF
+
+Addr1         Addr2         Date                    File(s)                                                                                              Checksum
+0x00000000    0x0021728B    Dec 17 15:16:31 2026    /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/impl_1/i2c_eeprom_test.bit    0x000B9669
+File Checksum Total                                                                                                                                      0x000B9669

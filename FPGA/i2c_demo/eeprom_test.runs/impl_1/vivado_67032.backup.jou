@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 17 15:14:38 2026
+# Process ID         : 67032
+# Current directory  : /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/impl_1
+# Command line       : vivado -log i2c_eeprom_test.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source i2c_eeprom_test.tcl -notrace
+# Log file           : /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/impl_1/i2c_eeprom_test.vdi
+# Journal file       : /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/impl_1/vivado.jou
+# Running On         : haneyume--xiaoxin-air-13-arp10
+# Platform           : Arch
+# Operating System   : Arch Linux
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics
+# CPU Frequency      : 4539.437 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 13598 MB
+# Swap memory        : 19327 MB
+# Total Virtual      : 32925 MB
+# Available Virtual  : 25102 MB
+#-----------------------------------------------------------
+source i2c_eeprom_test.tcl -notrace

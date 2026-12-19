@@ -1,0 +1,379 @@
+
+*** Running vivado
+    with args -log i2c_eeprom_test.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source i2c_eeprom_test.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 22-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 17 15:13:57 2026
+# Process ID         : 66453
+# Current directory  : /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/synth_1
+# Command line       : vivado -log i2c_eeprom_test.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source i2c_eeprom_test.tcl
+# Log file           : /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/synth_1/i2c_eeprom_test.vds
+# Journal file       : /mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/synth_1/vivado.jou
+# Running On         : haneyume--xiaoxin-air-13-arp10
+# Platform           : Arch
+# Operating System   : Arch Linux
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics
+# CPU Frequency      : 3484.406 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 13598 MB
+# Swap memory        : 19327 MB
+# Total Virtual      : 32925 MB
+# Available Virtual  : 25056 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Dec 17 15:13:57 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source i2c_eeprom_test.tcl -notrace
+Command: synth_design -top i2c_eeprom_test -part xc7a35tfgg484-2
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 66544
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2364.219 ; gain = 517.062 ; free physical = 2506 ; free virtual = 22947
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-9448] extra semicolon in $unit (global) scope [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/7seg_digitaltube/digitaltube_convert.v:15]
+INFO: [Synth 8-6157] synthesizing module 'i2c_eeprom_test' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:20]
+INFO: [Synth 8-6157] synthesizing module 'button_debounce' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/button/button_debounce.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'button_debounce' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/button/button_debounce.v:1]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master_top' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_top.v:1]
+INFO: [Synth 8-226] default block is never used [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_top.v:68]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master_byte_ctrl' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_byte_ctrl.v:75]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master_bit_ctrl' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_bit_ctrl.v:143]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master_bit_ctrl' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_bit_ctrl.v:143]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master_byte_ctrl' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_byte_ctrl.v:75]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master_top' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_master/i2c_master_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'dig_clock_generator' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/7seg_digitaltube/dig_clock_generator.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'dig_clock_generator' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/7seg_digitaltube/dig_clock_generator.v:3]
+INFO: [Synth 8-6157] synthesizing module 'digitaltube_convert' [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/7seg_digitaltube/digitaltube_convert.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'digitaltube_convert' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/7seg_digitaltube/digitaltube_convert.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_eeprom_test' (0#1) [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:20]
+WARNING: [Synth 8-7137] Register numbers_reg[5] in module i2c_eeprom_test has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:115]
+WARNING: [Synth 8-7137] Register numbers_reg[4] in module i2c_eeprom_test has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:115]
+WARNING: [Synth 8-7137] Register numbers_reg[3] in module i2c_eeprom_test has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:115]
+WARNING: [Synth 8-7137] Register numbers_reg[2] in module i2c_eeprom_test has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:115]
+WARNING: [Synth 8-7137] Register numbers_reg[1] in module i2c_eeprom_test has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:115]
+WARNING: [Synth 8-7137] Register numbers_reg[0] in module i2c_eeprom_test has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/src/i2c_eeprom_test.v:115]
+WARNING: [Synth 8-7129] Port i2c_slave_dev_addr[0] in module i2c_master_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2456.188 ; gain = 609.031 ; free physical = 2387 ; free virtual = 22833
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2474.000 ; gain = 626.844 ; free physical = 2379 ; free virtual = 22825
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2474.000 ; gain = 626.844 ; free physical = 2379 ; free virtual = 22825
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2474.000 ; gain = 0.000 ; free physical = 2379 ; free virtual = 22825
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/constrs_1/new/eeprom.xdc]
+Finished Parsing XDC File [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/constrs_1/new/eeprom.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/constrs_1/new/eeprom.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/i2c_eeprom_test_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/i2c_eeprom_test_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2587.770 ; gain = 0.000 ; free physical = 2293 ; free virtual = 22741
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2587.805 ; gain = 0.000 ; free physical = 2293 ; free virtual = 22741
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2587.805 ; gain = 740.648 ; free physical = 2241 ; free virtual = 22713
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2595.773 ; gain = 748.617 ; free physical = 2241 ; free virtual = 22713
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2595.773 ; gain = 748.617 ; free physical = 2241 ; free virtual = 22713
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'c_state_reg' in module 'i2c_master_bit_ctrl'
+INFO: [Synth 8-802] inferred FSM for state register 'c_state_reg' in module 'i2c_master_byte_ctrl'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_master_top'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_eeprom_test'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |               000000000000000001 |               000000000000000000
+                 start_a |               000000000000000010 |               000000000000000001
+                 start_b |               000000000000000100 |               000000000000000010
+                 start_c |               000000000000001000 |               000000000000000100
+                 start_d |               000000000000010000 |               000000000000001000
+                 start_e |               000000000000100000 |               000000000000010000
+                  stop_a |               000000000001000000 |               000000000000100000
+                  stop_b |               000000000010000000 |               000000000001000000
+                  stop_c |               000000000100000000 |               000000000010000000
+                  stop_d |               000000001000000000 |               000000000100000000
+                    wr_a |               000000010000000000 |               000010000000000000
+                    wr_b |               000000100000000000 |               000100000000000000
+                    wr_c |               000001000000000000 |               001000000000000000
+                    wr_d |               000010000000000000 |               010000000000000000
+                    rd_a |               000100000000000000 |               000000001000000000
+                    rd_b |               001000000000000000 |               000000010000000000
+                    rd_c |               010000000000000000 |               000000100000000000
+                    rd_d |               100000000000000000 |               000001000000000000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'c_state_reg' using encoding 'one-hot' in module 'i2c_master_bit_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 ST_IDLE |                              000 |                            00000
+                ST_START |                              001 |                            00001
+                 ST_READ |                              010 |                            00010
+                ST_WRITE |                              011 |                            00100
+                  ST_ACK |                              100 |                            01000
+                 ST_STOP |                              101 |                            10000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'c_state_reg' using encoding 'sequential' in module 'i2c_master_byte_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                             0110 |                             0000
+           S_WR_DEV_ADDR |                             1001 |                             0001
+           S_WR_REG_ADDR |                             0100 |                             0010
+          S_WR_REG_ADDR1 |                             0101 |                             1101
+               S_WR_DATA |                             0000 |                             0011
+          S_RD_DEV_ADDR0 |                             1011 |                             0110
+           S_WR_ERR_NACK |                             1010 |                             0101
+               S_WR_STOP |                             0001 |                             1011
+                S_WR_ACK |                             0010 |                             0100
+           S_RD_REG_ADDR |                             1101 |                             0111
+          S_RD_REG_ADDR1 |                             1110 |                             1110
+          S_RD_DEV_ADDR1 |                             1111 |                             1000
+               S_RD_DATA |                             1100 |                             1001
+               S_RD_STOP |                             0111 |                             1010
+                S_RD_ACK |                             1000 |                             1111
+                  S_WAIT |                             0011 |                             1100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'i2c_master_top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_INIT |                              000 |                             0000
+              STATE_READ |                              001 |                             0001
+             STATE_WAIT0 |                              010 |                             0010
+          STATE_INCREASE |                              011 |                             0011
+          STATE_DECREASE |                              100 |                             0100
+             STATE_RESET |                              101 |                             0101
+             STATE_WRITE |                              110 |                             0110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'i2c_eeprom_test'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2595.773 ; gain = 748.617 ; free physical = 2226 ; free virtual = 22706
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   24 Bit       Adders := 1     
+	   2 Input   23 Bit       Adders := 3     
+	   2 Input   16 Bit       Adders := 2     
+	   2 Input   14 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               24 Bit    Registers := 3     
+	               16 Bit    Registers := 3     
+	               14 Bit    Registers := 1     
+	                8 Bit    Registers := 6     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 7     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 37    
++---Muxes : 
+	   2 Input   24 Bit        Muxes := 1     
+	   2 Input   23 Bit        Muxes := 3     
+	  24 Input   18 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 1     
+	   2 Input   14 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 2     
+	   6 Input    8 Bit        Muxes := 1     
+	   7 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 24    
+	   6 Input    4 Bit        Muxes := 1     
+	  15 Input    4 Bit        Muxes := 1     
+	   7 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 7     
+	  15 Input    3 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 45    
+	  18 Input    1 Bit        Muxes := 5     
+	   6 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port i2c_slave_dev_addr[0] in module i2c_master_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 2603.773 ; gain = 756.617 ; free physical = 2215 ; free virtual = 22700
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2662.773 ; gain = 815.617 ; free physical = 2155 ; free virtual = 22640
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2701.820 ; gain = 854.664 ; free physical = 2119 ; free virtual = 22604
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2709.828 ; gain = 862.672 ; free physical = 2107 ; free virtual = 22592
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    38|
+|3     |LUT1   |    33|
+|4     |LUT2   |   120|
+|5     |LUT3   |    52|
+|6     |LUT4   |    54|
+|7     |LUT5   |    47|
+|8     |LUT6   |    94|
+|9     |MUXF7  |     1|
+|10    |FDCE   |   162|
+|11    |FDPE   |    14|
+|12    |FDRE   |    98|
+|13    |FDSE   |     8|
+|14    |IBUF   |     5|
+|15    |IOBUF  |     2|
+|16    |OBUF   |    14|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2884.641 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 2884.641 ; gain = 923.680 ; free physical = 1937 ; free virtual = 22420
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 2884.648 ; gain = 1037.484 ; free physical = 1937 ; free virtual = 22420
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2884.648 ; gain = 0.000 ; free physical = 1937 ; free virtual = 22420
+INFO: [Netlist 29-17] Analyzing 41 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2940.668 ; gain = 0.000 ; free physical = 2007 ; free virtual = 22490
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+
+Synth Design complete | Checksum: bf1a55ad
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+39 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2940.703 ; gain = 1234.727 ; free physical = 2007 ; free virtual = 22490
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2018.639; main = 1978.496; forked = 279.584
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3743.777; main = 2940.672; forked = 1041.953
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2964.680 ; gain = 0.000 ; free physical = 2007 ; free virtual = 22490
+INFO: [Common 17-1381] The checkpoint '/mnt/main_data/home/ff-c109/source/vivado/eeprom_test/eeprom_test.runs/synth_1/i2c_eeprom_test.dcp' has been generated.
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 15:14:29 2026...
