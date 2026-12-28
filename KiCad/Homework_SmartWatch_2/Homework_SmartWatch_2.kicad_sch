@@ -1450,9 +1450,129 @@
 			(embedded_fonts no)
 		)
 	)
+	(wire
+		(pts
+			(xy 71.12 121.92) (xy 82.55 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bcdfab1-24f2-4b7c-94e6-822093355e7d")
+	)
+	(wire
+		(pts
+			(xy 44.45 90.17) (xy 53.34 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dca60e5-6977-4193-a9d6-871f448bd4b7")
+	)
+	(wire
+		(pts
+			(xy 71.12 118.11) (xy 82.55 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71660dc9-f7cb-49eb-a910-47b8267f8678")
+	)
+	(wire
+		(pts
+			(xy 71.12 87.63) (xy 82.55 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82697cee-906e-47d5-8683-fc2d4746e796")
+	)
+	(wire
+		(pts
+			(xy 71.12 95.25) (xy 82.55 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7807a74-eed6-4a46-947a-0bfd0bffb8df")
+	)
+	(wire
+		(pts
+			(xy 71.12 114.3) (xy 82.55 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcbb020c-bfc9-4603-acb8-afccaee49c76")
+	)
+	(label "SPI2_CE"
+		(at 82.55 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07756024-1040-4ff3-aab0-a25e3dcb398b")
+	)
+	(label "FPGA_Announce"
+		(at 44.45 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "55946398-8f78-474c-9775-481bbfbef159")
+	)
+	(label "SPI2_MOSI"
+		(at 82.55 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "648bf3bf-e004-4513-a9d5-1e40aee3e029")
+	)
+	(label "SPI2_SCL"
+		(at 82.55 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b4ec1c6-c3c6-44d4-aee1-a49cd00ccd01")
+	)
+	(label "SPI2_MISO"
+		(at 82.55 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "986f8212-4242-4b16-b2a1-1fec0dc7c2a7")
+	)
+	(label "FPGA_Interrupt"
+		(at 82.55 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e56c7e97-6907-4108-b5ed-4bf35efebc7d")
+	)
 	(symbol
 		(lib_id "Nucleo:L476RG")
-		(at 54.61 39.37 0)
+		(at 45.72 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1463,7 +1583,7 @@
 		(fields_autoplaced yes)
 		(uuid "2b772a39-fcec-4b3b-b853-a1feb41ad789")
 		(property "Reference" "U1"
-			(at 71.12 39.37 0)
+			(at 62.23 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1473,7 +1593,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 36.83 15.24 0)
+			(at 27.94 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1483,7 +1603,7 @@
 			)
 		)
 		(property "Footprint" "Nucleo:L476RG"
-			(at 36.83 15.24 0)
+			(at 27.94 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1494,7 +1614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 15.24 0)
+			(at 27.94 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1505,7 +1625,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 36.83 15.24 0)
+			(at 27.94 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1748,6 +1868,52 @@
 				(path "/28fd2d6b-5e74-43f0-9c9d-a7632017a632"
 					(reference "U1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 118.745 75.565)
+		(size 66.04 42.545)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6da607a2-aab9-4a64-9c9d-b32562938c66")
+		(property "Sheetname" "FPGA_Core_Board"
+			(at 118.745 74.8534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FPGA_Submodule.kicad_sch"
+			(at 118.745 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Homework_SmartWatch_2"
+				(path "/28fd2d6b-5e74-43f0-9c9d-a7632017a632"
+					(page "2")
 				)
 			)
 		)

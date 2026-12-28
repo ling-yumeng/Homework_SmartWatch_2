@@ -671,13 +671,17 @@
         "uuid": "28fd2d6b-5e74-43f0-9c9d-a7632017a632"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "#PWR1-35,R1-3,U1-2,U_Artix1",
     "variants": []
   },
   "sheets": [
     [
       "28fd2d6b-5e74-43f0-9c9d-a7632017a632",
       "Homework_SmartWatch_2"
+    ],
+    [
+      "6da607a2-aab9-4a64-9c9d-b32562938c66",
+      "FPGA_Core_Board"
     ]
   ],
   "text_variables": {},
